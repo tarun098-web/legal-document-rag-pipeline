@@ -1,8 +1,12 @@
 # Legal Document RAG Pipeline
 
-An end-to-end legal document retrieval augmented generation system built with FastAPI, LangGraph, FAISS, SQLite, Hugging Face embeddings, Groq Llama 3.1 8B Instant, RAGAS evaluation, and a React frontend.
+An end-to-end legal document retrieval augmented generation system built with FastAPI, LangGraph, FAISS, SQLite, Gemini embeddings, Groq Llama 3.1 8B Instant, RAGAS evaluation, and a React frontend.
 
 The system ingests legal documents, chunks them with traceable metadata, embeds them into a FAISS vector index, retrieves grounded context for user questions, generates source-cited answers, and records every query in an audit log.
+
+## Demo Preview
+
+![Legal Document RAG dashboard showing a grounded answer with source citation](docs/assets/demo-preview.png)
 
 ## Why This Project Matters
 
@@ -11,7 +15,7 @@ Legal RAG systems fail when retrieval is weak, generated answers are not grounde
 - Source-cited answers with retrieved snippets.
 - Context validation before generation.
 - Full SQLite audit trail for ingestion and query events.
-- Provider boundaries for embeddings and LLMs.
+- Provider boundaries for embeddings and LLMs, with Gemini as the default embedding provider and Hugging Face as an optional fallback.
 - RAGAS-based evaluation for faithfulness, answer relevance, and context precision.
 - A polished React interface for upload, querying, audit inspection, and evaluation.
 
@@ -23,7 +27,7 @@ React Frontend
     -> Document Ingestion
       -> Text Extraction
       -> Chunking + Metadata
-      -> Hugging Face Embeddings
+      -> Gemini Embeddings
       -> FAISS Vector Store
       -> SQLite Audit Log
     -> Query Pipeline
