@@ -101,6 +101,3 @@ React will run at `http://localhost:5173`.
 
 This project is for legal document analysis and retrieval assistance. It does not provide legal advice. Generated answers should be reviewed by a qualified legal professional.
 
-## Resume Summary
-
-Built a full-stack agentic Legal Document RAG system with FastAPI, LangGraph, FAISS, Hugging Face embeddings, Groq Llama 3.1, SQLite traceability, RAGAS evaluation, and a React dashboard for document ingestion, grounded Q&A, source citation, and audit inspection.
