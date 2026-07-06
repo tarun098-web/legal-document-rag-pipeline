@@ -1,0 +1,13 @@
+Sample Services Agreement
+
+1. Termination
+Either party may terminate this agreement with thirty days written notice. Immediate termination is permitted if the other party materially breaches the agreement and fails to cure the breach within ten business days after receiving written notice.
+
+2. Confidentiality
+Each party must protect confidential information using reasonable care and may use confidential information only to perform obligations under this agreement.
+
+3. Limitation of Liability
+Neither party will be liable for indirect, incidental, special, consequential, or punitive damages. The total liability of either party will not exceed the fees paid in the six months before the claim.
+
+4. Governing Law
+This agreement is governed by the laws of England and Wales.

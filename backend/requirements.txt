@@ -1,0 +1,16 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+pydantic==2.10.4
+pydantic-settings==2.7.1
+sqlalchemy==2.0.36
+httpx==0.28.1
+huggingface-hub==1.22.0
+numpy==2.2.1
+faiss-cpu==1.9.0.post1
+pypdf==5.1.0
+python-docx==1.1.2
+langgraph==0.2.60
+ragas==0.2.9
+datasets==3.2.0
+pytest==8.3.4
